@@ -4,33 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>יום ההולדת של גוני</title>
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" id="ati" href="/icons/icon-10-180.png">
+<link rel="icon" type="image/png" id="fav" href="/icons/icon-10-32.png">
 <link rel="manifest" href="/manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="גוני 🎂">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#ff4f8b">
+<meta name="theme-color" id="tc" content="#ff4f8b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Fredoka:wght@600&family=Suez+One&family=Karantina:wght@700&family=Amatic+SC:wght@700&family=Bellefair&family=Heebo:wght@800&family=Frank+Ruhl+Libre:wght@700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: שמח, צבעוני, לילדה בת 10 – חגיגי בלי בלגן
-   IDEA: כרטיס הזמנה למסיבה / קופסת מתנה עם בלונים
-   PICTURE: מונה ענק בתוך "כרטיס" ורוד עם בלונים מצוירים
-   COLOUR and TYPE: ורוד סוכריה, צהוב שמש, טורקיז; Secular One + Rubik
-   LAYOUT: מונה למעלה, אחר כך רשימת מתנות, משימות מסיבה, נתונים כיפיים */
-:root{color-scheme:light dark;--bg:light-dark(#fff6fa,#1e1028);--card:light-dark(#ffffff,#2b1838);--ink:light-dark(#2a1240,#fbeefe);--soft:light-dark(#7a5b8c,#c9b2d6);--pink:#ff4f8b;--yel:#ffd23f;--tq:#2ec4b6;--pur:#7b3fe4;--line:light-dark(#f3d9e6,#43294f)}
+/* VOICE: חגיגי ומשתנה עם הגיל – משובב בגיל 10, בוגר ואלגנטי בגיל 20
+   IDEA: כרטיס הזמנה למסיבה שמתעצב מחדש כל שנה
+   PICTURE: מונה ענק בתוך הכרטיס עם בלונים בצבעי השנה
+   COLOUR and TYPE: ערכת צבעים וגופן כותרת לכל גיל; Rubik לטקסט
+   LAYOUT: מונה למעלה, רשימת משאלות + רעיונות, משימות מסיבה, נתונים כיפיים */
+:root{color-scheme:light dark;--bg:light-dark(#fff6fa,#1e1028);--card:light-dark(#ffffff,#2b1838);--ink:light-dark(#2a1240,#fbeefe);--soft:light-dark(#7a5b8c,#c9b2d6);--line:light-dark(#f3d9e6,#43294f);--h1:#ff4f8b;--h2:#ff7aa8;--h3:#ffd23f;--hk:#fff;--t1:#ff4f8b;--t2:#7b3fe4;--t3:#2ec4b6;--t4:#f39c12;--b1:#7b3fe4;--b2:#2ec4b6;--b3:#ffd23f;--acc:#ff4f8b;--acc2:#2ec4b6;--tf:"Secular One"}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
-h1,h2,.num{font-family:"Secular One",Rubik,sans-serif;font-weight:400}
+h1,h2,.num{font-family:var(--tf),Rubik,sans-serif;font-weight:700}
 h2{font-size:clamp(24px,4vw,32px);line-height:1.1;margin:0 0 6px}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1100px;margin:0 auto}
 button,input,select{font:inherit;font-size:16px;color:inherit}
 button{cursor:pointer;min-height:44px;border-radius:14px;border:0;padding:0 18px;font-weight:700}
-:focus-visible{outline:3px solid var(--pur);outline-offset:2px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .hint{color:var(--soft);font-size:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -38,37 +38,39 @@ button{cursor:pointer;min-height:44px;border-radius:14px;border:0;padding:0 18px
 <body>
 
 <style>
-.hero{background:linear-gradient(160deg,var(--pink),#ff7aa8 55%,var(--yel));color:#fff;position:relative;overflow:hidden}
+.hero{background:linear-gradient(160deg,var(--h1),var(--h2) 55%,var(--h3));color:var(--hk);position:relative;overflow:hidden}
 .hero .wrap{position:relative;z-index:1;display:grid;gap:18px}
-.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.05;margin:0;text-wrap:balance;text-shadow:0 3px 0 rgba(120,20,70,.25)}
+.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.05;margin:0;text-wrap:balance;text-shadow:0 3px 0 rgba(0,0,0,.12)}
 .sub{font-size:clamp(17px,2.4vw,22px);font-weight:500;margin:0}
 .clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.5vw,16px);max-width:760px}
-.tile{background:rgba(255,255,255,.95);color:#2a1240;border-radius:22px;padding:14px 6px 10px;text-align:center;box-shadow:0 8px 0 rgba(120,20,70,.18)}
-.tile .num{font-size:clamp(34px,8vw,72px);line-height:1;display:block;color:var(--pink)}
-.tile:nth-child(2) .num{color:var(--pur)}.tile:nth-child(3) .num{color:var(--tq)}.tile:nth-child(4) .num{color:#f39c12}
+.tile{background:rgba(255,255,255,.95);color:#2a1240;border-radius:22px;padding:14px 6px 10px;text-align:center;box-shadow:0 8px 0 rgba(0,0,0,.14)}
+.tile .num{font-size:clamp(34px,8vw,72px);line-height:1;display:block;color:var(--t1)}
+.tile:nth-child(2) .num{color:var(--t2)}.tile:nth-child(3) .num{color:var(--t3)}.tile:nth-child(4) .num{color:var(--t4)}
 .tile span:last-child{font-size:14px;font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{background:rgba(255,255,255,.22);border:2px solid rgba(255,255,255,.55);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
 .bar{height:16px;background:rgba(255,255,255,.35);border-radius:99px;overflow:hidden;max-width:760px}
-.bar i{display:block;height:100%;background:#fff;border-radius:99px;transition:width .6s}
-.party{background:#fff;color:var(--pink);font-size:18px;justify-self:start;box-shadow:0 5px 0 rgba(120,20,70,.25)}
-.party:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(120,20,70,.25)}
+.bar i{display:block;height:100%;background:var(--hk);border-radius:99px;transition:width .6s}
+.party{background:#fff;color:var(--acc);font-size:18px;justify-self:start;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+.party:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 .balloons{position:absolute;inset-inline-start:-10px;bottom:-30px;width:min(42vw,360px);opacity:.95;pointer-events:none}
-.balloons g{animation:bob 4s ease-in-out infinite}.balloons g:nth-child(2){animation-delay:-1.3s}.balloons g:nth-child(3){animation-delay:-2.6s}
+.balloons g{animation:bob 4s ease-in-out infinite}.balloons g:nth-child(3){animation-delay:-1.3s}.balloons g:nth-child(4){animation-delay:-2.6s}
 @keyframes bob{50%{transform:translateY(-10px)}}
+.prev{background:#2a1240;color:#fff;text-align:center;padding:8px;font-size:14px}
+.prev a{color:#ffd23f}
 @media(max-width:600px){.balloons{width:46vw;opacity:.35}.tile{border-radius:16px}}
-.bday .tile .num{font-size:clamp(28px,6vw,48px)}
 </style>
+<div class="prev" id="prev" hidden></div>
 <header class="band hero" id="hero">
   <svg class="balloons" viewBox="0 0 300 380" aria-hidden="true">
     <defs><radialGradient id="sh" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-    <g><path d="M90 200 C 95 260 70 300 100 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="90" cy="130" rx="58" ry="72" fill="#7b3fe4"/><ellipse cx="90" cy="130" rx="58" ry="72" fill="url(#sh)"/><path d="M84 200h12l-6 10z" fill="#7b3fe4"/></g>
-    <g><path d="M185 170 C 180 240 210 300 170 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="185" cy="100" rx="55" ry="68" fill="#2ec4b6"/><ellipse cx="185" cy="100" rx="55" ry="68" fill="url(#sh)"/><path d="M179 166h12l-6 10z" fill="#2ec4b6"/></g>
-    <g><path d="M240 250 C 250 300 220 340 240 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="240" cy="195" rx="45" ry="56" fill="#ffd23f"/><ellipse cx="240" cy="195" rx="45" ry="56" fill="url(#sh)"/><path d="M234 249h12l-6 10z" fill="#ffd23f"/></g>
+    <g><path d="M90 200 C 95 260 70 300 100 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="90" cy="130" rx="58" ry="72" style="fill:var(--b1)"/><ellipse cx="90" cy="130" rx="58" ry="72" fill="url(#sh)"/><path d="M84 200h12l-6 10z" style="fill:var(--b1)"/></g>
+    <g><path d="M185 170 C 180 240 210 300 170 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="185" cy="100" rx="55" ry="68" style="fill:var(--b2)"/><ellipse cx="185" cy="100" rx="55" ry="68" fill="url(#sh)"/><path d="M179 166h12l-6 10z" style="fill:var(--b2)"/></g>
+    <g><path d="M240 250 C 250 300 220 340 240 380" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="240" cy="195" rx="45" ry="56" style="fill:var(--b3)"/><ellipse cx="240" cy="195" rx="45" ry="56" fill="url(#sh)"/><path d="M234 249h12l-6 10z" style="fill:var(--b3)"/></g>
   </svg>
   <div class="wrap">
     <h1 id="title">גוני חוגגת 10!</h1>
-    <p class="sub" id="sub">עוד רגע זה קורה – יום רביעי, 31 במרץ 2027</p>
+    <p class="sub" id="sub">עוד רגע זה קורה</p>
     <div class="clock" id="clock">
       <div class="tile"><span class="num" id="d">–</span><span>ימים</span></div>
       <div class="tile"><span class="num" id="h">–</span><span>שעות</span></div>
@@ -78,7 +80,7 @@ button{cursor:pointer;min-height:44px;border-radius:14px;border:0;padding:0 18px
     <div class="chips" id="chips"></div>
     <div>
       <div class="bar" aria-label="כמה עבר מהשנה עד יום ההולדת"><i id="prog" style="width:0"></i></div>
-      <p class="hint" style="color:#fff;margin:6px 0 0" id="progTxt"></p>
+      <p class="hint" style="color:inherit;opacity:.9;margin:6px 0 0" id="progTxt"></p>
     </div>
     <button class="party" id="party" type="button">🎉 קונפטי!</button>
   </div>
@@ -91,27 +93,31 @@ button{cursor:pointer;min-height:44px;border-radius:14px;border:0;padding:0 18px
 .add{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .add input{flex:1 1 180px;min-height:46px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:0 14px}
 .add select{min-height:46px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:0 10px}
-.go{background:var(--pink);color:#fff}
-.tq{background:var(--tq);color:#fff}
+.go{background:var(--acc);color:#fff}
+.tq{background:var(--acc2);color:#fff}
 ul.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .it{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;background:var(--bg);border:2px solid var(--line)}
 .it .t{flex:1;font-weight:500;overflow-wrap:anywhere}
 .it.done .t{text-decoration:line-through;color:var(--soft)}
-.it .ck{width:30px;height:30px;min-height:30px;padding:0;border-radius:50%;border:3px solid var(--tq);background:transparent;flex:none;color:#fff;font-size:16px}
-.it.done .ck{background:var(--tq)}
+.it .ck{width:30px;height:30px;min-height:30px;padding:0;border-radius:50%;border:3px solid var(--acc2);background:transparent;flex:none;color:#fff;font-size:16px}
+.it.done .ck{background:var(--acc2)}
 .it .x{background:transparent;color:var(--soft);padding:0 8px;min-height:36px;font-size:20px}
 .stars{color:#f5a623;letter-spacing:1px;flex:none;font-size:15px}
-.tag{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--yel);color:#2a1240;flex:none}
+.tag{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--h3);color:#2a1240;flex:none}
 .empty{color:var(--soft);text-align:center;padding:18px;border:2px dashed var(--line);border-radius:16px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:12px}
 .ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.ideas{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.idea{background:transparent;border:2px dashed var(--acc);color:var(--ink);font-weight:500;min-height:40px;border-radius:99px;padding:0 14px}
+.idea:hover{background:var(--line)}
+h3{font-size:16px;margin:18px 0 0}
 </style>
 <main class="band"><div class="wrap grid">
   <section class="card" aria-labelledby="gh">
     <h2 id="gh">🎁 רשימת המשאלות שלי</h2>
     <p class="hint" style="margin:0">כתבי מה הכי בא לך לקבל, וסמני כמה זה חשוב לך. מתנה שקיבלת – סמני ✓</p>
     <form class="add" id="gf">
-      <input id="gi" placeholder="למשל: ערכת יצירה של צמידים" maxlength="80" aria-label="מתנה חדשה">
+      <input id="gi" placeholder="מה בא לך לקבל?" maxlength="80" aria-label="מתנה חדשה">
       <select id="gp" aria-label="כמה חשוב">
         <option value="3">★★★ הכי רוצה</option><option value="2" selected>★★ רוצה</option><option value="1">★ יהיה נחמד</option>
       </select>
@@ -119,6 +125,8 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
     </form>
     <ul class="list" id="gl"></ul>
     <div class="row"><span class="hint" id="gc"></span><button class="ghost" id="copy" type="button">📋 העתיקי את הרשימה</button></div>
+    <h3 id="ih">רעיונות לגיל 10 – לחצי כדי להוסיף</h3>
+    <div class="ideas" id="ideas"></div>
   </section>
 
   <div style="display:grid;gap:clamp(16px,3vw,32px)">
@@ -136,13 +144,48 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
     </section>
   </div>
 </div>
-<p class="hint wrap" style="margin-top:18px">הרשימות נשמרות בטלפון או במחשב שבו כותבים אותן.</p>
+<p class="hint wrap" style="margin-top:18px">הרשימות נשמרות בטלפון או במחשב שבו כותבים אותן, ומתחילות מחדש כל שנה. העיצוב מתחלף לבד ב-1 באפריל.</p>
 </main>
 
 <canvas id="cf" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9"></canvas>
 
 <script>
 {
+const T={
+10:{f:'"Secular One"',h:['#ff4f8b','#ff7aa8','#ffd23f'],hk:'#fff',t:['#ff4f8b','#7b3fe4','#2ec4b6','#f39c12'],b:['#7b3fe4','#2ec4b6','#ffd23f'],acc:'#ff4f8b',acc2:'#2ec4b6',e:'🎈',title:'גוני חוגגת 10!',tag:'ספרה עגולה ראשונה – עשר שנים של גוני',
+  tasks:['לבחור נושא למסיבה','רשימת חברות להזמין','איזו עוגה? 🍰','להכין פלייליסט'],
+  gifts:['ערכת יצירה לצמידים','ספר הרפתקאות','ערכת סליים','משחק קופסה','תיק צבעוני']},
+11:{f:'Fredoka',h:['#1b1464','#5b2a9d','#c2399a'],hk:'#fff',t:['#5b2a9d','#c2399a','#1fb5c9','#e8a200'],b:['#f7b801','#1fb5c9','#ffffff'],acc:'#c2399a',acc2:'#1fb5c9',e:'🚀',title:'גוני בת 11 – עד הירח!',tag:'שנה של כוכבים, חלל וחלומות גדולים',
+  tasks:['מסיבת פיג׳מות תחת הכוכבים','הזמנות בעיצוב חלל','קאפקייקס גלקסי','מקרן כוכבים לתאורה'],
+  gifts:['מקרן כוכבים לחדר','טלסקופ קטן','ערכת ניסויים מדעיים','פאזל 1000 חלקים','מנורת לבה']},
+12:{f:'"Suez One"',h:['#f6d6d6','#f3b6c2','#d4a24c'],hk:'#4a2030',t:['#c0587a','#b8862e','#8a5a9e','#e07a5f'],b:['#d4a24c','#ffffff','#c0587a'],acc:'#c0587a',acc2:'#b8862e',e:'👑',title:'בת מצווה לגוני!',tag:'12 – שנה של התבגרות, חגיגה ואחריות',
+  tasks:['לבחור מקום לאירוע','צלם או צלמת','שמלה לאירוע','פרויקט מצווה או התנדבות','ברכה שגוני תכתוב'],
+  gifts:['שרשרת עם השם','מצלמה מיידית','שעון חכם','תכשיט ראשון','יום כיף מפנק']},
+13:{f:'Fredoka',h:['#00a6c0','#48d1cc','#ffe38f'],hk:'#fff',t:['#00809a','#ff6b6b','#e59a00','#3a86ff'],b:['#ff6b6b','#ffb703','#3a86ff'],acc:'#00809a',acc2:'#ff6b6b',e:'🌊',title:'גוני בת 13!',tag:'גלים, שמש וחברות – שנת קיץ אינסופית',
+  tasks:['מסיבת בריכה או ים','פלייליסט קיץ','ארטיקים ביתיים','משחקי מים'],
+  gifts:['אוזניות אלחוטיות','רמקול עמיד במים','סקייטבורד','ערכת צביעת בגדים','כרטיס לפארק מים']},
+14:{f:'Karantina',h:['#ff7e5f','#e94e77','#8e44ad'],hk:'#fff',t:['#e94e77','#8e44ad','#ff8c42','#2d9cdb'],b:['#ffd166','#2d9cdb','#ffffff'],acc:'#e94e77',acc2:'#8e44ad',e:'📼',title:'גוני 14 – רטרו וייבז',tag:'שקיעה ניאונית, רולרים ומוזיקה של פעם',
+  tasks:['מסיבת שנות ה-80','רולר או באולינג','פינת צילום עם אביזרים','ערב קריוקי'],
+  gifts:['מצלמה מיידית','רולרבליידס','פטיפון קטן','תאורת LED לחדר','ז׳קט ג׳ינס']},
+15:{f:'"Amatic SC"',h:['#2f6f4f','#7fb685','#f4e3b1'],hk:'#fff',t:['#2f6f4f','#e07a5f','#b8902a','#6a8caf'],b:['#f4e3b1','#e07a5f','#ffffff'],acc:'#2f6f4f',acc2:'#e07a5f',e:'🌿',title:'גוני בת 15',tag:'שנה של צמיחה – ירוק, רגוע ויפה',
+  tasks:['פיקניק בטבע','סדנת טרריום','מגשי פירות','שרשראות אורות'],
+  gifts:['טרריום','ערכת ציור בצבעי מים','מחברת עור','צמח מיוחד לחדר','סדנת קרמיקה']},
+16:{f:'Bellefair',h:['#b8a1e3','#e3c6f0','#f7f7fb'],hk:'#3a2a5c',t:['#7d5ba6','#c058d8','#5e60ce','#e0568f'],b:['#c77dff','#ffffff','#ff70a6'],acc:'#7d5ba6',acc2:'#c058d8',e:'💜',title:'Sweet 16 – גוני',tag:'לילך, כסף ונצנצים – שש־עשרה מתוקה',
+  tasks:['ערב בנות','ספא ביתי','קינוח מעוצב','סרטון ברכות מחברות'],
+  gifts:['בושם ראשון','ערכת טיפוח','תיק מעצבים','קורס שהיא רוצה','ערב הופעה']},
+17:{f:'Heebo',h:['#0f0f1a','#2b0f3a','#ff2e88'],hk:'#fff',t:['#ff2e88','#00a8c0','#d4a000','#a259ff'],b:['#00e5ff','#ffe600','#ff2e88'],acc:'#ff2e88',acc2:'#00a8c0',e:'🎤',title:'גוני 17 – הבמה שלך',tag:'אורות, מוזיקה ולילה שלא נגמר',
+  tasks:['מסיבה עם פלייליסט או די־ג׳יי','כרטיסים להופעה','אורות ניאון','קוד לבוש של במה'],
+  gifts:['כרטיסים להופעה','אוזניות טובות','יוקלילה או גיטרה','מנוי למוזיקה','מיקרופון קריוקי']},
+18:{f:'"Frank Ruhl Libre"',h:['#0b1d3a','#1f3b73','#c9a227'],hk:'#fff',t:['#b8902a','#3d6fd6','#d65a85','#21a597'],b:['#c9a227','#ffffff','#4f8cff'],acc:'#1f3b73',acc2:'#b8902a',e:'🚗',title:'גוני בת 18!',tag:'בגרות, רישיון ועולם שלם שנפתח',
+  tasks:['שיעורי נהיגה','ארוחה חגיגית עם המשפחה','מסיבת 18','אלבום תמונות של 18 שנה'],
+  gifts:['שיעורי נהיגה','מזוודה לטיול','מחשב נייד','תכשיט למזכרת','טיול לחו״ל']},
+19:{f:'Heebo',h:['#1a1a1a','#333333','#ff6f61'],hk:'#fff',t:['#ff6f61','#1a1a1a','#ff6f61','#1a1a1a'],b:['#ff6f61','#ffffff','#333333'],acc:'#ff6f61',acc2:'#1a1a1a',e:'☕',title:'גוני 19',tag:'פשוט, בוגר, ובדיוק כמו שהיא',
+  tasks:['ערב במסעדה עם חברים','יום חופש מפנק','הקינוח האהוב'],
+  gifts:['חוויה עם חברות','ציוד לטיול','מנוי לחדר כושר','כרטיס טיסה','קורס צילום']},
+20:{f:'"Suez One"',h:['#5a0f2e','#9b2242','#e8c27a'],hk:'#fff',t:['#9b2242','#b8862e','#5a0f2e','#e07a5f'],b:['#e8c27a','#ffffff','#9b2242'],acc:'#9b2242',acc2:'#b8862e',e:'🥂',title:'גוני חוגגת 20!',tag:'עשור שני נסגר – שמפניה, זיכרונות ומה שבא',
+  tasks:['מסיבת עשרים','מכתב לגוני של גיל 30','אלבום של 20 שנה','ארוחה חגיגית'],
+  gifts:['טיול סוף שבוע','תכשיט מיוחד','חוויה בלתי נשכחת','שעון','מצלמה מקצועית']}
+};
 const BORN=new Date(2017,2,31);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -150,78 +193,93 @@ const DAYS=['ראשון','שני','שלישי','רביעי','חמישי','שיש
 const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 
+/* preview: #age-12 */
+const pm=/^#age-(\d{2})$/.exec(location.hash);
+const PREVIEW=pm?Math.max(10,Math.min(20,+pm[1])):0;
+
 function nextBday(now){
+  if(PREVIEW){const date=new Date(2017+PREVIEW,2,31);return {date,isToday:false}}
   let y=now.getFullYear();
   const today=new Date(y,2,31);
   if(now.getMonth()===2&&now.getDate()===31) return {date:today,isToday:true};
   if(now>today) y++;
   return {date:new Date(y,2,31),isToday:false};
 }
+const AGE=nextBday(new Date()).date.getFullYear()-2017;
+const TH=T[Math.min(20,Math.max(10,AGE))];
+
+function applyTheme(){
+  const r=document.documentElement.style;
+  [['--h1',TH.h[0]],['--h2',TH.h[1]],['--h3',TH.h[2]],['--hk',TH.hk],['--t1',TH.t[0]],['--t2',TH.t[1]],['--t3',TH.t[2]],['--t4',TH.t[3]],['--b1',TH.b[0]],['--b2',TH.b[1]],['--b3',TH.b[2]],['--acc',TH.acc],['--acc2',TH.acc2],['--tf',TH.f]].forEach(([k,v])=>r.setProperty(k,v));
+  const ic=Math.min(20,AGE);
+  $('ati').href=`/icons/icon-${ic}-180.png`;$('fav').href=`/icons/icon-${ic}-32.png`;
+  $('tc').content=TH.h[0];
+  $('party').textContent=`${TH.e} קונפטי!`;
+  $('ih').textContent=`רעיונות לגיל ${AGE} – לחצי כדי להוסיף`;
+  if(PREVIEW){$('prev').hidden=false;$('prev').innerHTML=`תצוגה מקדימה של העיצוב לגיל ${PREVIEW} · <a href="#">חזרה לשנה הנוכחית</a>`}
+}
+
 let party=false;
 function tick(){
   const now=new Date();
   const {date,isToday}=nextBday(now);
-  const age=date.getFullYear()-2017;
-  $('title').textContent=isToday?`מזל טוב גוני! היום את בת ${age}! 🎂`:`גוני חוגגת ${age}!`;
-  $('sub').textContent=isToday?'כל היום הזה שלך – תיהני מכל רגע':`עוד רגע זה קורה – יום ${DAYS[date.getDay()]}, 31 במרץ ${date.getFullYear()}`;
+  $('title').textContent=isToday?`מזל טוב גוני! היום את בת ${AGE}! 🎂`:(AGE>20?`גוני חוגגת ${AGE}!`:TH.title);
+  $('sub').textContent=isToday?'כל היום הזה שלך – תיהני מכל רגע':`${TH.tag} · יום ${DAYS[date.getDay()]}, 31 במרץ ${date.getFullYear()}`;
   if(isToday){
-    $('clock').hidden=true;
+    $('clock').hidden=true;$('chips').innerHTML='';
     if(!party){party=true;burst(250)}
   }else{
     $('clock').hidden=false;
-    let ms=date-now;
+    let ms=Math.max(0,date-now);
     const d=Math.floor(ms/864e5);ms-=d*864e5;
     const h=Math.floor(ms/36e5);ms-=h*36e5;
     const m=Math.floor(ms/6e4);ms-=m*6e4;
     const s=Math.floor(ms/1e3);
     $('d').textContent=d;$('h').textContent=String(h).padStart(2,'0');$('m').textContent=String(m).padStart(2,'0');$('s').textContent=String(s).padStart(2,'0');
-    const sleeps=Math.round((new Date(date.getFullYear(),date.getMonth(),date.getDate())-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
-    const weeks=Math.floor(sleeps/7);
-    $('chips').innerHTML=[`😴 עוד ${sleeps} לילות שינה`,`📅 ${weeks} שבועות ו-${sleeps%7} ימים`,`🎂 ${age} נרות על העוגה`].map(t=>`<span class="chip">${t}</span>`).join('');
+    const sleeps=Math.max(0,Math.round((date-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5));
+    $('chips').innerHTML=[`😴 עוד ${sleeps} לילות שינה`,`📅 ${Math.floor(sleeps/7)} שבועות ו-${sleeps%7} ימים`,`🎂 ${AGE} נרות על העוגה`].map(t=>`<span class="chip">${t}</span>`).join('');
   }
   const last=new Date(date.getFullYear()-(isToday?0:1),2,31);
-  const pct=isToday?100:Math.min(100,(now-last)/(date-last)*100);
+  const pct=isToday?100:Math.max(0,Math.min(100,(now-last)/(date-last)*100));
   $('prog').style.width=pct.toFixed(1)+'%';
   $('progTxt').textContent=isToday?'הגענו! 100%':`עברנו כבר ${pct.toFixed(1)}% מהדרך מיום ההולדת הקודם`;
 }
 
 function facts(){
   const now=new Date();
-  const lived=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-BORN)/864e5);
+  const lived=Math.max(0,Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-BORN)/864e5));
   const {date}=nextBday(now);
   const f=[
-    ['🌟',`גוני נולדה ביום שישי, 31 במרץ 2017`],
+    ['🌟','גוני נולדה ביום שישי, 31 במרץ 2017'],
     ['📆',`עד היום עברו ${lived.toLocaleString('he-IL')} ימים מאז שנולדת`],
     ['💓',`הלב שלך דפק בערך ${(lived*24*60*90/1e6).toFixed(0)} מיליון פעמים`],
-    ['🌍',`הקפת את השמש ${Math.floor(lived/365.25)} פעמים – והסיבוב ה-${date.getFullYear()-2017} כמעט נגמר`],
+    ['🌍',`הקפת את השמש ${Math.floor(lived/365.25)} פעמים – והסיבוב ה-${AGE} כבר בדרך`],
     ['😴',`ישנת בערך ${Math.round(lived*10/24).toLocaleString('he-IL')} ימים שלמים`],
-    ['🎉',`יום ההולדת ה-${date.getFullYear()-2017} יוצא ביום ${DAYS[date.getDay()]}`]
+    ['🎉',`יום ההולדת ה-${AGE} יוצא ביום ${DAYS[date.getDay()]}`]
   ];
   $('facts').innerHTML=f.map(([i,t])=>`<li class="it"><span style="font-size:22px">${i}</span><span class="t">${t}</span></li>`).join('');
 }
 
-let gifts=load('goni-gifts',[
-  {t:'ערכת יצירה לצמידים',p:3,done:false},
-  {t:'ספר הרפתקאות חדש',p:2,done:false},
-  {t:'אוזניות צבעוניות',p:1,done:false}
-]);
-let tasks=load('goni-tasks',[
-  {t:'לבחור נושא למסיבה',done:false},
-  {t:'רשימת חברות להזמין',done:false},
-  {t:'איזו עוגה? 🍰',done:false},
-  {t:'להכין פלייליסט',done:false}
-]);
+/* lists per age; age 10 inherits the earlier list */
+const GK='goni-gifts-'+AGE,TK='goni-tasks-'+AGE;
+let gifts=load(GK,null);
+if(!gifts) gifts=AGE===10?load('goni-gifts',[]):[];
+let tasks=load(TK,null);
+if(!tasks) tasks=(AGE===10?load('goni-tasks',null):null)||TH.tasks.map(t=>({t,done:false}));
+
 function renderGifts(){
-  const g=[...gifts.map((x,i)=>({...x,i}))].sort((a,b)=>a.done-b.done||b.p-a.p);
+  const g=gifts.map((x,i)=>({...x,i})).sort((a,b)=>a.done-b.done||b.p-a.p);
   $('gl').innerHTML=g.length?g.map(x=>`<li class="it${x.done?' done':''}">
     <button class="ck" data-g="${x.i}" aria-label="קיבלתי">${x.done?'✓':''}</button>
     <span class="t">${esc(x.t)}</span>
     ${x.done?'<span class="tag">קיבלתי!</span>':`<span class="stars">${'★'.repeat(x.p)}</span>`}
     <button class="x" data-gx="${x.i}" aria-label="מחיקה">×</button></li>`).join('')
-    :'<li class="empty">עוד אין משאלות – מה הכי בא לך? 🌈</li>';
+    :`<li class="empty">עוד אין משאלות – מה הכי בא לך השנה? ${TH.e}</li>`;
   const got=gifts.filter(x=>x.done).length;
   $('gc').textContent=gifts.length?`${gifts.length} משאלות · ${got} כבר התגשמו`:'';
-  save('goni-gifts',gifts);
+  const have=new Set(gifts.map(x=>x.t));
+  $('ideas').innerHTML=TH.gifts.filter(t=>!have.has(t)).map(t=>`<button class="idea" type="button" data-idea="${esc(t)}">+ ${esc(t)}</button>`).join('')||'<span class="hint">כל הרעיונות כבר ברשימה 🙂</span>';
+  save(GK,gifts);
 }
 function renderTasks(){
   $('pl').innerHTML=tasks.length?tasks.map((x,i)=>`<li class="it${x.done?' done':''}">
@@ -229,23 +287,24 @@ function renderTasks(){
     <span class="t">${esc(x.t)}</span>
     <button class="x" data-tx="${i}" aria-label="מחיקה">×</button></li>`).join('')
     :'<li class="empty">הכל מוכן! 🥳</li>';
-  save('goni-tasks',tasks);
+  save(TK,tasks);
 }
 $('gf').addEventListener('submit',e=>{e.preventDefault();const t=$('gi').value.trim();if(!t)return;gifts.push({t,p:+$('gp').value,done:false});$('gi').value='';renderGifts();burst(40)});
 $('pf').addEventListener('submit',e=>{e.preventDefault();const t=$('pi').value.trim();if(!t)return;tasks.push({t,done:false});$('pi').value='';renderTasks()});
+$('ideas').addEventListener('click',e=>{const b=e.target.closest('[data-idea]');if(!b)return;gifts.push({t:b.dataset.idea,p:2,done:false});renderGifts();burst(30)});
 $('gl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.g){const x=gifts[+b.dataset.g];x.done=!x.done;if(x.done)burst(80)}
   else if(b.dataset.gx){gifts.splice(+b.dataset.gx,1)}renderGifts()});
 $('pl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.t){tasks[+b.dataset.t].done^=true}else if(b.dataset.tx){tasks.splice(+b.dataset.tx,1)}renderTasks()});
+  if(b.dataset.t){const x=tasks[+b.dataset.t];x.done=!x.done}else if(b.dataset.tx){tasks.splice(+b.dataset.tx,1)}renderTasks()});
 $('copy').addEventListener('click',async()=>{
-  const txt='🎁 רשימת המשאלות של גוני:\n'+gifts.filter(x=>!x.done).sort((a,b)=>b.p-a.p).map(x=>`${'★'.repeat(x.p)} ${x.t}`).join('\n');
+  const txt=`🎁 רשימת המשאלות של גוני לגיל ${AGE}:\n`+gifts.filter(x=>!x.done).sort((a,b)=>b.p-a.p).map(x=>`${'★'.repeat(x.p)} ${x.t}`).join('\n');
   try{await navigator.clipboard.writeText(txt);$('copy').textContent='✓ הועתק!'}catch(e){$('copy').textContent='לא הצלחתי להעתיק'}
   setTimeout(()=>$('copy').textContent='📋 העתיקי את הרשימה',2000)});
 
-/* confetti */
+/* confetti in the year's colours */
 const cv=$('cf'),cx=cv.getContext('2d');let bits=[],raf=0;
-const COLS=['#ff4f8b','#ffd23f','#2ec4b6','#7b3fe4','#ff9f1c','#fff'];
+const COLS=[...TH.t,...TH.b];
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function burst(n){
   if(reduce)return;
@@ -260,8 +319,9 @@ function step(){
   raf=bits.length?requestAnimationFrame(step):0;
 }
 $('party').addEventListener('click',()=>burst(160));
+addEventListener('hashchange',()=>location.reload());
 
-tick();facts();renderGifts();renderTasks();
+applyTheme();tick();facts();renderGifts();renderTasks();
 setInterval(tick,1000);
 }
 </script>
