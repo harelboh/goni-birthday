@@ -195,7 +195,7 @@ function facts(){
     ['💓',`הלב שלך דפק בערך ${(lived*24*60*90/1e6).toFixed(0)} מיליון פעמים`],
     ['🌍',`הקפת את השמש ${Math.floor(lived/365.25)} פעמים – והסיבוב ה-${date.getFullYear()-2017} כמעט נגמר`],
     ['😴',`ישנת בערך ${Math.round(lived*10/24).toLocaleString('he-IL')} ימים שלמים`],
-    ['🎉',`יום ההולדת ה-10 יוצא ביום ${DAYS[new Date(2027,2,31).getDay()]} – באמצע חופשת פסח`]
+    ['🎉',`יום ההולדת ה-${date.getFullYear()-2017} יוצא ביום ${DAYS[date.getDay()]}`]
   ];
   $('facts').innerHTML=f.map(([i,t])=>`<li class="it"><span style="font-size:22px">${i}</span><span class="t">${t}</span></li>`).join('');
 }
